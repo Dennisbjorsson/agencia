@@ -58,11 +58,11 @@ header {
   background-color: white;
 
 }
+
 .nav__link--active {
+  
   color: rgb(5, 94, 124)
 
-
- 
 }
 
 .inicio__hero {
@@ -261,7 +261,7 @@ header {
   border: none;
   border-radius: 8px;
   cursor: pointer;
-  transition: background 0.3s;
+  transition: background 0.3s ease;
 }
 
 .contatos__enviar--active:hover {
