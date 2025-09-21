@@ -3,6 +3,7 @@
     margin: 0;
 }
 
+
 body {
 
     font-family: Arial, Helvetica, sans-serif;
@@ -26,58 +27,73 @@ header {
 }
 
 
+.nav__menu {
 
-.menu {
   display: flex;
-  list-style: none;
   gap: 1.5rem;
+  color: beige;
+  list-style: none;
+  flex-wrap: wrap;
+  
+}
+
+
+
+.nav__link {
+
+  color: beige;
+  padding: 1.5rem 1.5rem 1.5rem 1.5rem;
+  text-decoration: none;
+  font-weight: bold;
   flex-wrap: wrap;
 }
 
-.menu a {
-  text-decoration: none;
-  color: white;
-  font-weight: bold;
-  transition: color 0.3s;
-
-}
-
-.menu a:hover {
-  color: #ffd700;
+.nav__link:hover{
+  color: aquamarine;
 }
 
 
+.nav__item--active{
+
+  background-color: white;
+
+}
+.nav__link--active {
+  color: rgb(5, 94, 124)
 
 
-/* Seção de boas-vindas */
-.hero {
+ 
+}
+
+.inicio__hero {
   
-  text-align: left; /* ou center se quiser centralizado */
-  max-width: 900px;  /* controla a largura máxima do conteúdo */
-  margin: 0 auto; /* centraliza no meio da tela */
-  padding: 5rem 2rem; /* espaço interno */
+  text-align: left; 
+  max-width: 900px;  
+  margin: 0 auto; 
+  padding: 5rem 2rem; 
 }
 
-/* Título principal */
-.hero h1 {
-  font-size: 3rem;   /* tamanho bem grande */
-  font-weight: bold; /* negrito */
-  line-height: 1.2;  /* altura da linha mais compacta */
+.inicio__boasVindas {
+
+  font-size: 3rem;   
+  font-weight: bold; 
+  line-height: 1.2;  
   margin-bottom: 1.5rem;
 }
 
-/* Subtítulo */
-.hero p {
+.inicio__paragrafo {
+
   font-size: 1.25rem;
   margin-bottom: 2rem;
   color: #333;
 }
 
+.inicio__btn {
 
-.hero .btn {
+    
   display: inline-block;
-  font-size: 1.25rem;  /* maior que o normal */
-  padding: 1rem 2rem;  /* botão grande */
+  font-size: 1.25rem;  
+  padding: 1rem 2rem;  
   background-color: #d62828; 
   outline: none;
   color: white;
@@ -86,14 +102,14 @@ header {
   cursor: pointer;
   font-weight: bold;
   transition: background 0.3s ease;
-  display: inline-block;   /* evita comportamento de linha */
+  display: inline-block;   
   text-decoration: none; 
 }
 
-.hero .btn:hover {
-  background-color: #b71c1c; 
-}
+.inicio__btn:hover {
 
+   background-color: #b71c1c; 
+}
 
 
 .servicos {
@@ -103,7 +119,7 @@ header {
    
 }
 
-.grid-servicos {
+.servicos__grid-servicos {
 
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(220px,1fr));
@@ -111,81 +127,78 @@ header {
     margin-top: 2rem;
 }
 
-.servico {
-
+.servicos__design {
     
-    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
-    padding: 1.5rem;
-    border-radius: 10px;
+  
+    color: black;
     font-size: 1.5rem;
-    transition: transform 0.3s;
-    text-align: center;
+    font-weight: bold;
 
 }
 
-.servico img {
-
-  width: 80px;
-  margin-bottom: 1rem;
-
-}
-
-.design {
+.servicos__imagem-design {
 
   max-width: 100%;
   height: auto;
-  display: block; /* tira espaços extras abaixo da imagem */
+  display: block; 
   margin: 0 auto; 
 }
 
-.desenvolvimento {
+
+.servicos__web {
+
+    color: black;
+    font-size: 1.5rem;
+    font-weight: bold;
+
+}
+
+.servicos__imagem-web {
 
   max-width: 100%;
   height: auto;
-  display: block; /* tira espaços extras abaixo da imagem */
+  display: block; 
   margin: 0 auto; 
 }
 
-.redes {
+.servicos__redes-sociais {
 
+    color: black;
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-top: 2rem;
+
+
+}
+
+.servicos__redes {
+  
   max-width: 100%;
   height: auto;
-  display: block; /* tira espaços extras abaixo da imagem */
-  margin: 0 auto; 
+  display: block; 
+  margin: 0 auto;
+  
 }
 
-.descricao {
+.sobre__nos{
 
-  font-size: 1.2rem;
-  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
-
-
-}
-
-
-
-.servico:hover {
-  transform: translateY(-5px);
-  background: #eaeaea;
-}
-
-
-
-.sobre {
-
-    padding: 3rem, 2rem;
-    text-align: center;
-    margin-bottom: 2rem;
-}
-
-.sobre h2 {
-
+  text-align: center;
   font-size: 1.5rem;
-  margin-bottom: 10px;
-  margin-top: 10rem;
+  font-weight: bold;
+  margin: 2rem;
 }
 
-.sobre p {
+.sobre__image{
+
+  
+  max-width: 100%;
+  height: auto;
+  display: block; /* tira espaços extras abaixo da imagem */
+  margin: 0 auto;
+
+}
+
+.sobre__pa {
 
   font-size: 1.3rem;
   font-family: Arial, Helvetica, sans-serif;
@@ -194,15 +207,9 @@ header {
 
 }
 
-.image {
-
-  max-width: 100%;
-  height: auto;
-  display: block; /* tira espaços extras abaixo da imagem */
-  margin: 0 auto; 
-}
 
 .depoimentos {
+
   background: #b2b5b6;
   padding: 3rem 2rem;
   text-align: center;
@@ -210,36 +217,44 @@ header {
   font-size: 1rem;
 }
 
-.depoimento h2 {
+.depoimentos__h2 {
+
   margin: 1rem auto;
   max-width: 600px;
   font-style: italic;
-  
 }
 
 
-
 .contato {
+
   padding: 3rem 2rem;
   text-align: center;
 }
 
-form {
+.contatos__formulario {
+
   display: flex;
   flex-direction: column;
   gap: 1rem;
   max-width: 400px;
   margin: 2rem auto;
+
+
 }
 
-input, textarea {
+.contatos__nome, .contatos__email, textarea {
+
+  
   padding: 0.8rem;
   border: 1px solid #ccc;
   border-radius: 8px;
   width: 100%;
+
 }
 
-button {
+       
+.contatos__enviar {
+
   background: #4a76a8;
   color: white;
   padding: 0.8rem;
@@ -249,18 +264,20 @@ button {
   transition: background 0.3s;
 }
 
-button:hover {
+.contatos__enviar--active:hover {
+
   background: #355f87;
 }
 
-/* Rodapé */
-footer {
+.footer {
+  
   background: #4a76a8;
   color: white;
   text-align: center;
   padding: 1rem;
   margin-top: 2rem;
 }
+
 
 /* Responsividade */
 @media (max-width: 768px) {
@@ -269,7 +286,8 @@ footer {
     gap: 1rem;
   }
 
-  .menu {
+  .nav__menu {
+    
     justify-content: center;
   }
 }
