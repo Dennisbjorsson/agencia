@@ -1,0 +1,12 @@
+@use "sass:math";
+
+$cor-primaria:rgb(5, 94, 124);
+$cor-segundaria:black;
+$espacamento-padrao:20px;
+$espacamento-metade: calc($espacamento-padrao / 2);
+$fonte-padrao: "Arial", "sans-serif";
+$fonte-depoimento: cursive;
+$imagens-responsivas: max-width 100%, height auto, display block, margin 0 auto; 
+$texto-decoracao: none;
+$alinhamento-texto: center;
+$peso-fonte: bold;

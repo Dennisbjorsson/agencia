@@ -1,24 +1,20 @@
 * {
-    padding: 0;
-    margin: 0;
+  padding: 0;
+  margin: 0;
 }
-
 
 body {
-
-    font-family: Arial, Helvetica, sans-serif;
-    line-height: 1.6;
-    color: #131111;
+  font-family: "Arial", "sans-serif";
+  line-height: 1.6;
+  color: #131111;
 }
 
-
 header {
-  
   display: flex;
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: "Arial", "sans-serif";
   justify-content: space-between;
   align-items: center;
-  background: #4a76a8;
+  background: rgb(5, 94, 124);
   padding: 1rem 2rem;
   color: white;
   position: sticky;
@@ -26,75 +22,35 @@ header {
   z-index: 10;
 }
 
-
 .nav__menu {
-
   display: flex;
   gap: 1.5rem;
   color: beige;
   list-style: none;
   flex-wrap: wrap;
-  
 }
-
-
-
 .nav__link {
-
   color: beige;
   padding: 1.5rem 1.5rem 1.5rem 1.5rem;
   text-decoration: none;
   font-weight: bold;
   flex-wrap: wrap;
 }
-
-.nav__link:hover{
+.nav__link:hover {
   color: aquamarine;
 }
-
-
-.nav__item--active{
-
+.nav__item--active {
   background-color: white;
-
 }
-
 .nav__link--active {
-  
-  color: rgb(5, 94, 124)
-
-}
-
-.inicio__hero {
-  
-  text-align: left; 
-  max-width: 900px;  
-  margin: 0 auto; 
-  padding: 5rem 2rem; 
-}
-
-.inicio__boasVindas {
-
-  font-size: 3rem;   
-  font-weight: bold; 
-  line-height: 1.2;  
-  margin-bottom: 1.5rem;
-}
-
-.inicio__paragrafo {
-
-  font-size: 1.25rem;
-  margin-bottom: 2rem;
-  color: #333;
+  color: rgb(5, 94, 124);
 }
 
 .inicio__btn {
-
-    
   display: inline-block;
-  font-size: 1.25rem;  
-  padding: 1rem 2rem;  
-  background-color: #d62828; 
+  font-size: 1.25rem;
+  padding: 1rem 2rem;
+  background-color: #d62828;
   outline: none;
   color: white;
   border: none;
@@ -102,159 +58,126 @@ header {
   cursor: pointer;
   font-weight: bold;
   transition: background 0.3s ease;
-  display: inline-block;   
-  text-decoration: none; 
+  display: inline-block;
+  text-decoration: none;
 }
-
 .inicio__btn:hover {
-
-   background-color: #b71c1c; 
+  background-color: #b71c1c;
 }
 
+.inicio {
+  text-align: left;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 5rem 2rem;
+}
+.inicio__boasVindas {
+  font-size: 3rem;
+  font-weight: bold;
+  line-height: 1.2;
+  margin-bottom: 1.5rem;
+}
+.inicio__paragrafo {
+  font-size: 1.25rem;
+  margin-bottom: 20px;
+  color: #333;
+}
 
 .servicos {
-
-    padding: 3rem, 2rem;
-    text-align: center;
-   
+  padding: 3rem, 2rem;
+  text-align: center;
 }
-
 .servicos__grid-servicos {
-
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px,1fr));
-    gap: 1.5rem;
-    margin-top: 2rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
 }
-
 .servicos__design {
-    
-  
-    color: black;
-    font-size: 1.5rem;
-    font-weight: bold;
-
+  color: black;
+  font-size: 1.5rem;
+  font-weight: bold;
 }
-
 .servicos__imagem-design {
-
   max-width: 100%;
   height: auto;
-  display: block; 
-  margin: 0 auto; 
-}
-
-
-.servicos__web {
-
-    color: black;
-    font-size: 1.5rem;
-    font-weight: bold;
-
-}
-
-.servicos__imagem-web {
-
-  max-width: 100%;
-  height: auto;
-  display: block; 
-  margin: 0 auto; 
-}
-
-.servicos__redes-sociais {
-
-    color: black;
-    font-size: 1.5rem;
-    font-weight: bold;
-    margin-top: 2rem;
-
-
-}
-
-.servicos__redes {
-  
-  max-width: 100%;
-  height: auto;
-  display: block; 
+  display: block;
   margin: 0 auto;
-  
+}
+.servicos__web {
+  color: black;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+.servicos__imagem-web {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+.servicos__redes-sociais {
+  color: black;
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-top: 2rem;
+}
+.servicos__redes {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
 }
 
-.sobre__nos{
-
+.sobre__nos {
   text-align: center;
   font-size: 1.5rem;
   font-weight: bold;
   margin: 2rem;
 }
-
-.sobre__image{
-
-  
+.sobre__image {
   max-width: 100%;
   height: auto;
-  display: block; /* tira espaços extras abaixo da imagem */
+  display: block;
   margin: 0 auto;
-
 }
-
 .sobre__pa {
-
   font-size: 1.3rem;
   font-family: Arial, Helvetica, sans-serif;
   margin-bottom: 1rem;
-  text-align: center
-
+  text-align: center;
 }
 
-
 .depoimentos {
-
   background: #b2b5b6;
   padding: 3rem 2rem;
   text-align: center;
   font-family: cursive;
   font-size: 1rem;
 }
-
 .depoimentos__h2 {
-
   margin: 1rem auto;
   max-width: 600px;
   font-style: italic;
 }
 
-
-.contato {
-
+.contatos {
   padding: 3rem 2rem;
   text-align: center;
 }
-
 .contatos__formulario {
-
   display: flex;
   flex-direction: column;
   gap: 1rem;
   max-width: 400px;
   margin: 2rem auto;
-
-
 }
-
-.contatos__nome, .contatos__email, textarea {
-
-  
+.contatos__nome, .contatos__contatos__email, .contatos__textarea {
   padding: 0.8rem;
   border: 1px solid #ccc;
   border-radius: 8px;
   width: 100%;
-
 }
-
-       
 .contatos__enviar {
-
   background: #4a76a8;
   color: white;
   padding: 0.8rem;
@@ -263,21 +186,17 @@ header {
   cursor: pointer;
   transition: background 0.3s ease;
 }
-
-.contatos__enviar--active:hover {
-
+.contatos__enviar:hover {
   background: #355f87;
 }
 
 .footer {
-  
-  background: #4a76a8;
+  background: rgb(5, 94, 124);
   color: white;
   text-align: center;
   padding: 1rem;
   margin-top: 2rem;
 }
-
 
 /* Responsividade */
 @media (max-width: 768px) {
@@ -285,9 +204,9 @@ header {
     flex-direction: column;
     gap: 1rem;
   }
-
   .nav__menu {
-    
     justify-content: center;
   }
 }
+
+/*# sourceMappingURL=estilos.css.map */
